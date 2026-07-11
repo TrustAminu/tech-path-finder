@@ -1,0 +1,32 @@
+{
+  "Backend Engineer": [
+    "Learn Python",
+    "Learn SQL",
+    "Build APIs",
+    "Learn Docker"
+  ],
+  "Frontend Developer": [
+    "Learn HTML",
+    "Learn CSS",
+    "Learn JavaScript",
+    "Learn React"
+  ],
+  "Cybersecurity Analyst": [
+    "Learn Linux",
+    "Learn Networking",
+    "Study Security Basics",
+    "Practice Labs"
+  ],
+  "Data Scientist": [
+    "Learn Python",
+    "Learn Pandas",
+    "Learn Statistics",
+    "Learn Machine Learning"
+  ],
+  "DevOps Engineer": [
+    "Learn Linux",
+    "Learn Docker",
+    "Learn CI/CD",
+    "Learn Cloud"
+  ]
+}

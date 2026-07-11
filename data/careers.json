@@ -1,0 +1,62 @@
+{
+  "Backend Engineer": {
+    "skills": ["Python", "FastAPI", "SQL", "Docker"],
+    "description": "Build APIs, databases and backend systems."
+  },
+  "Frontend Developer": {
+    "skills": ["HTML", "CSS", "JavaScript", "React"],
+    "description": "Build modern user interfaces."
+  },
+  "Full Stack Developer": {
+    "skills": ["Python", "JavaScript", "SQL", "React"],
+    "description": "Build both frontend and backend systems."
+  },
+  "Mobile Developer": {
+    "skills": ["Flutter", "Dart", "Firebase"],
+    "description": "Create Android and iOS applications."
+  },
+  "Cybersecurity Analyst": {
+    "skills": ["Linux", "Networking", "Python", "Wireshark"],
+    "description": "Protect systems and investigate threats."
+  },
+  "Cloud Engineer": {
+    "skills": ["AWS", "Azure", "Linux", "Terraform"],
+    "description": "Deploy and manage cloud systems."
+  },
+  "DevOps Engineer": {
+    "skills": ["Docker", "Linux", "CI/CD", "Kubernetes"],
+    "description": "Automate deployments and infrastructure."
+  },
+  "Data Analyst": {
+    "skills": ["Excel", "SQL", "Power BI"],
+    "description": "Analyze business data."
+  },
+  "Data Scientist": {
+    "skills": ["Python", "Pandas", "Machine Learning"],
+    "description": "Create predictive models."
+  },
+  "Machine Learning Engineer": {
+    "skills": ["Python", "TensorFlow", "ML"],
+    "description": "Develop AI systems."
+  },
+  "UI/UX Designer": {
+    "skills": ["Figma", "Research", "Wireframing"],
+    "description": "Design products and experiences."
+  },
+  "QA Engineer": {
+    "skills": ["Testing", "Automation", "Selenium"],
+    "description": "Ensure software quality."
+  },
+  "Game Developer": {
+    "skills": ["Unity", "C#", "Game Design"],
+    "description": "Build games and simulations."
+  },
+  "Embedded Engineer": {
+    "skills": ["C", "Microcontrollers", "Electronics"],
+    "description": "Build software for hardware devices."
+  },
+  "Product Manager": {
+    "skills": ["Planning", "Communication", "Analytics"],
+    "description": "Guide product development."
+  }
+}
